@@ -1,0 +1,14 @@
+SOLID PRINCIPLES
+
+1. Single Responsibility
+
+ - Each class should have only one sole purpose, and not be filled with excessive functionality
+
+2. Open Closed 
+ - classes Should be open for extension, closed for modificaction
+
+ - In other words, you Should not have to rewrite an exiting class for implementing new 
+
+3 - Liskov Subsitution
+
+  - This means that every subclass or derived class should be subsitution   
